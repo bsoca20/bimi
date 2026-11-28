@@ -512,6 +512,24 @@
   .sub-link span{font-size:15px}
   .submenu-grid{gap:0 12px}
 }
+
+/* v-final: delimited event card, quieter labels/dates, dots on links */
+:host{--mr-card:#1e2420;--mr-dim:#76807a}
+.conf-tab-date{font-size:12px;color:var(--mr-dim);letter-spacing:0.03em}
+.sub-label,.res-section-label{text-transform:uppercase;font-size:11px;letter-spacing:0.15em;color:var(--mr-dim)}
+.sub-label{margin:0 0 4px}
+
+.conf-visual{margin-top:12px;border:1px solid rgba(255,255,255,0.14);border-bottom:0;border-radius:14px 14px 0 0;background:var(--mr-card)}
+.event-ctas{background:var(--mr-card);padding:14px 14px 16px}
+.conf-detail{margin:0;padding:16px 16px 12px;border:1px solid rgba(255,255,255,0.14);border-top:1px solid var(--mr-line);border-radius:0 0 14px 14px;background:var(--mr-card)}
+.submenu-grid{gap:0 16px}
+.sub-link{display:flex;align-items:center;gap:10px;padding:7px 0}
+.sub-link::before{display:block;content:'';flex:none;width:4px;height:4px;border-radius:50%;background:#59635c;transition:background .15s}
+.sub-link:hover::before{background:var(--mr-accent)}
+.res-item{display:flex;align-items:center;gap:10px}
+.res-item::before{display:block;content:'';flex:none;width:4px;height:4px;border-radius:50%;background:#59635c}
+.res-item:hover::before{background:var(--mr-accent)}
+.conf-list-footer{padding:16px 4px 2px}
 `;
   var HTML=`<div class="mr"><div class="nav-root">
 <div class="nav-wrapper">

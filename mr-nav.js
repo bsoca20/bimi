@@ -615,7 +615,7 @@
   <!-- COL 2 + COL 3 wrappers per conference -->
 
   <!-- NYC -->
-  <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-nyc">
     <div class="event-img">
       <div class="event-img-bg img-nyc"></div>
@@ -626,13 +626,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now</a>
-      <a href="#" class="cta-secondary">Call for Speakers</a>
+      <a href="#" class="cta-primary">Get Tickets</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 
   <!-- SAO PAULO -->
-  <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-sao">
     <div class="event-img">
       <div class="event-img-bg img-sao"></div>
@@ -643,13 +643,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Get Notified</a>
-      <a href="#" class="cta-secondary">Express Interest</a>
+      <a href="#" class="cta-secondary">Get Notified</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 
   <!-- LONDON -->
-  <div class="conf-detail" id="detail-lon"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-lon"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-lon">
     <div class="event-img">
       <div class="event-img-bg img-lon"></div>
@@ -660,13 +660,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Get Notified</a>
-      <a href="#" class="cta-secondary">Express Interest</a>
+      <a href="#" class="cta-secondary">Get Notified</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 
   <!-- AUSTIN -->
-  <div class="conf-detail active" id="detail-atx"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail active" id="detail-atx"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual active" id="visual-atx">
     <div class="event-img">
       <div class="event-img-bg img-atx"></div>
@@ -677,13 +677,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now</a>
-      <a href="#" class="cta-secondary">Call for Speakers</a>
+      <a href="#" class="cta-primary">Get Tickets</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 
   <!-- SINGAPORE -->
-  <div class="conf-detail" id="detail-singapore"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-singapore"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-singapore">
     <div class="event-img">
       <div class="event-img-bg img-singapore"></div>
@@ -694,13 +694,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now</a>
-      <a href="#" class="cta-secondary">Call for Speakers</a>
+      <a href="#" class="cta-primary">Get Tickets</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 
   <!-- SAN FRANCISCO -->
-  <div class="conf-detail" id="detail-sf"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-sf"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Past agenda</span></a><a class="sub-link" href="#"><span>Speaker lineup</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship program</span></a><a class="sub-link" href="#"><span>Logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-sf">
     <div class="event-img">
       <div class="event-img-bg img-sf"></div>
@@ -711,8 +711,8 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now</a>
-      <a href="#" class="cta-secondary">Call for Speakers</a>
+      <a href="#" class="cta-primary">Get Tickets</a>
+      <a href="#" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
 

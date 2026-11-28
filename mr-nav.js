@@ -40,7 +40,7 @@
   border-bottom:2px solid transparent;
   transition:color .15s,border-color .15s;user-select:none;
 }
-.nav-item:hover,.nav-item.open{color:#fff;border-bottom-color:#e05a4e}
+.nav-item:hover,.nav-item.open{color:#fff;border-bottom-color:#D9574C}
 .nav-item svg.chevron{
   width:9px;height:9px;stroke:currentColor;stroke-width:2.5;fill:none;
   opacity:0.4;transition:transform .2s,opacity .2s;flex-shrink:0;
@@ -86,7 +86,7 @@
   border-left:2px solid transparent;
   display:flex;align-items:center;gap:10px;
 }
-.conf-tab:hover,.conf-tab.active{background:#1a1a1a;border-left-color:#e05a4e}
+.conf-tab:hover,.conf-tab.active{background:#1a1a1a;border-left-color:#D9574C}
 .conf-tab-flag{font-size:20px;line-height:1;flex-shrink:0;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5))}
 .conf-tab-info{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
 .conf-tab-name{
@@ -103,7 +103,7 @@
   font-size:7px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
   padding:2px 6px;border-radius:999px;flex-shrink:0;font-family:'Josefin Sans',sans-serif;
 }
-.b-tickets{background:rgba(224,90,78,0.15);color:#e05a4e;border:1px solid rgba(224,90,78,0.3)}
+.b-tickets{background:rgba(217,87,76,0.15);color:#D9574C;border:1px solid rgba(217,87,76,0.3)}
 .b-early{background:rgba(210,150,50,0.12);color:#d4922a;border:1px solid rgba(210,150,50,0.25)}
 .b-soon{background:rgba(255,255,255,0.03);color:#444;border:1px solid #222}
 .conf-list-footer{
@@ -111,7 +111,7 @@
 }
 .conf-list-footer a{
   font-size:10px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
-  color:#e05a4e;display:flex;align-items:center;gap:6px;cursor:pointer;
+  color:#D9574C;display:flex;align-items:center;gap:6px;cursor:pointer;
   text-decoration:none;font-family:'Josefin Sans',sans-serif;transition:color .15s;
 }
 .conf-list-footer a:hover{color:#ff7a6a}
@@ -159,7 +159,7 @@
   content:'';width:4px;height:4px;border-radius:50%;
   background:#2a2a2a;flex-shrink:0;transition:background .12s;margin-top:1px;
 }
-.sub-link:hover::before{background:#e05a4e}
+.sub-link:hover::before{background:#D9574C}
 .sub-link span{
   font-size:11px;font-weight:700;letter-spacing:0.05em;color:#aaa;
   transition:color .12s;font-family:'Josefin Sans',sans-serif;text-transform:uppercase;
@@ -212,7 +212,7 @@
   padding:11px 16px;border-radius:8px;cursor:pointer;
   font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
   font-family:'Josefin Sans',sans-serif;text-decoration:none;
-  background:#e05a4e;color:#fff;border:none;
+  background:#D9574C;color:#fff;border:none;
   transition:background .15s,transform .1s;
 }
 .cta-primary:hover{background:#c94a3f;transform:translateY(-1px)}
@@ -224,7 +224,7 @@
   background:transparent;color:#aaa;
   border:1px solid #2a2a2a;transition:border-color .15s,color .15s;
 }
-.cta-secondary:hover{border-color:#e05a4e;color:#fff}
+.cta-secondary:hover{border-color:#D9574C;color:#fff}
 .cta-notify{
   display:flex;align-items:center;justify-content:center;
   padding:11px 16px;border-radius:8px;cursor:pointer;
@@ -265,7 +265,7 @@
   content:'';width:4px;height:4px;border-radius:50%;
   background:#222;flex-shrink:0;transition:background .12s;margin-top:1px;
 }
-.res-item:hover::before{background:#e05a4e}
+.res-item:hover::before{background:#D9574C}
 .res-item span{
   font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
   color:#999;font-family:'Josefin Sans',sans-serif;transition:color .12s;
@@ -431,19 +431,87 @@
   .nav-root{justify-content:flex-end}
   .nav-wrapper{position:static;margin:8px 0;padding:0 6px;height:56px;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(13,13,13,0.9)}
   .nav-items{top:calc(100% - 2px);left:12px;right:12px}
-  .nav-sponsor{display:flex;align-items:center;justify-content:center;flex-shrink:0;height:50px;margin:8px 0 2px;border:2px solid #e05a4e;border-radius:999px;
+  .nav-sponsor{display:flex;align-items:center;justify-content:center;flex-shrink:0;height:50px;margin:8px 0 2px;border:2px solid #D9574C;border-radius:999px;
     color:#fff;font-size:15px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;transition:background .15s}
-  .nav-sponsor:hover{background:#e05a4e}
+  .nav-sponsor:hover{background:#D9574C}
 }
 
 /* custom element adaptations: hamburger at every width */
 :host{display:block;position:relative;height:100%}
 .nav-root{padding:0;height:100%;align-items:center;justify-content:flex-end}
 .nav-wrapper{height:auto;margin:0;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
-.nav-burger{width:50px;height:50px;background:rgba(13,13,13,0.92);border:2px solid #e05a4e;border-radius:14px;transition:background .15s}
-.nav-burger:hover,.nav-wrapper.menu-open .nav-burger{background:rgba(224,90,78,0.18)}
 .nav-items{position:fixed;top:auto;left:auto;right:12px;width:min(480px,calc(100vw - 24px))}
 @media (min-width:861px){.nav-sponsor{display:none}}
+
+/* \u2550\u2550\u2550 branding: #171B18 box, Futura, site-style buttons \u2550\u2550\u2550 */
+:host{--mr-bg:#171B18;--mr-raise:#202622;--mr-line:rgba(255,255,255,0.09);--mr-accent:#D9574C;--mr-muted:#939d95;--mr-text:#e8ece8;
+ --mr-regular:"Futura","Futura PT","Futura LT","futura-lt-w01-book","Josefin Sans",sans-serif;
+ --mr-bold:"Futura","Futura PT","Futura LT","futura-lt-w01-bold","Josefin Sans",sans-serif}
+.mr,.mr *{font-family:var(--mr-regular);text-transform:none}
+.nav-burger{background:var(--mr-bg);border:2px solid var(--mr-accent)}
+.nav-burger:hover,.nav-wrapper.menu-open .nav-burger{background:var(--mr-raise)}
+.nav-items{background:var(--mr-bg);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid var(--mr-line);border-radius:16px;padding:8px;gap:2px}
+.nav-item{font-family:var(--mr-bold);font-weight:700;font-size:18px;letter-spacing:0.01em;color:#fff;height:52px;padding:0 14px}
+.nav-item:hover,.nav-item.open{background:var(--mr-raise)}
+.nav-item svg.chevron{color:var(--mr-muted)}
+.dropdown{background:transparent;border:0;border-radius:0;margin:0 0 4px;padding:6px 6px 10px;box-shadow:none}
+.dropdown.mega.visible{display:flex;flex-direction:column}
+.dropdown.res.visible{display:block}
+
+.conf-list{order:1;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0;border:0;background:transparent}
+.conf-tab{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px;padding:11px 12px;border:1px solid var(--mr-line);border-radius:12px;background:transparent;cursor:pointer;transition:border-color .15s,background .15s}
+.conf-tab:hover{border-color:rgba(255,255,255,0.25);background:transparent}
+.conf-tab.active{border-color:var(--mr-accent);background:rgba(217,87,76,0.12)}
+.conf-tab-info{display:contents}
+.conf-tab-name{grid-column:1;grid-row:1;font-family:var(--mr-bold);font-weight:700;font-size:17px;color:#fff;letter-spacing:0;white-space:nowrap}
+.conf-tab-date{grid-column:1 / -1;grid-row:2;font-size:14px;color:#aeb7b0;letter-spacing:0.02em;white-space:nowrap}
+.conf-tab-badge{display:inline-block;grid-column:2;grid-row:1;font-size:11px;font-weight:400;letter-spacing:0.02em;padding:2px 9px;border:0;border-radius:999px;white-space:nowrap}
+.b-early{background:rgba(212,146,42,0.22);color:#f0b45a}
+.b-soon{background:rgba(255,255,255,0.1);color:#c9cfca}
+
+.conf-visual{order:2;display:none;flex-direction:column;margin-top:10px;border:1px solid var(--mr-line);border-radius:14px;overflow:hidden;background:transparent}
+.conf-visual.active{display:flex}
+.event-img{flex:none;height:96px;min-height:0}
+.event-img-overlay{background:linear-gradient(to bottom,rgba(23,27,24,0) 45%,rgba(23,27,24,0.6) 100%)}
+.event-img-label{display:none}
+.event-ctas{display:flex;flex-direction:row;gap:10px;padding:12px;background:var(--mr-bg)}
+.cta-primary,.cta-secondary{flex:1;display:flex;align-items:center;justify-content:center;height:46px;padding:0 12px;border-radius:999px;font-family:var(--mr-regular);font-weight:400;font-size:15px;letter-spacing:0.02em;text-transform:uppercase;white-space:nowrap;text-decoration:none;transform:none}
+.cta-primary{background:var(--mr-accent);color:#fff;border:2px solid var(--mr-accent)}
+.cta-primary:hover{background:#c24a40;border-color:#c24a40;transform:none}
+.cta-secondary{background:transparent;color:#fff;border:2px solid var(--mr-accent)}
+.cta-secondary:hover{background:rgba(217,87,76,0.16);color:#fff}
+
+.conf-detail{order:3;background:transparent;border:0;padding:16px 4px 0;overflow:visible;display:none}
+.conf-detail.active{display:block}
+.detail-topbar{display:none}
+.submenu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:0}
+.sub-label{text-transform:none;margin:0 0 6px;font-size:14px;font-weight:400;letter-spacing:0.15em;color:var(--mr-muted)}
+.sub-link{display:block;padding:7px 0;border-radius:0;background:none;text-decoration:none;gap:0}
+.sub-link:hover{background:none}
+.sub-link::before{display:none}
+.sub-link span{text-transform:none;font-size:16px;font-weight:400;letter-spacing:0.02em;color:var(--mr-text)}
+.sub-link:hover span{color:var(--mr-accent)}
+.conf-list-footer{order:4;padding:14px 4px 2px;border:0;background:none}
+.conf-list-footer a{text-transform:none;font-size:15px;font-weight:400;letter-spacing:0.04em;color:var(--mr-accent);text-decoration:none}
+
+.res-section-label{text-transform:none;font-size:14px;font-weight:400;letter-spacing:0.15em;color:var(--mr-muted);padding:10px 8px 4px}
+.res-item{padding:9px 8px;border-radius:8px}
+.res-item:hover{background:var(--mr-raise)}
+.res-item::before{display:none}
+.res-item span{text-transform:none;font-size:16px;font-weight:400;letter-spacing:0.02em;color:var(--mr-text)}
+.res-item:hover span{color:#fff}
+.res-divider{background:var(--mr-line)}
+
+.nav-sponsor{border:2px solid var(--mr-accent);font-family:var(--mr-regular);font-weight:400;font-size:16px;letter-spacing:0.02em}
+.nav-sponsor:hover{background:var(--mr-accent)}
+
+@media (max-width:480px){
+  .conf-tab-badge{grid-column:1;grid-row:3;justify-self:start;margin-top:4px}
+  .event-ctas{flex-direction:column}
+  .cta-primary,.cta-secondary{flex:none;width:100%}
+  .sub-link span{font-size:15px}
+  .submenu-grid{gap:0 12px}
+}
 `;
   var HTML=`<div class="mr"><div class="nav-root">
 <div class="nav-wrapper">
@@ -470,19 +538,16 @@
 
   <!-- COL 1: Conference list -->
   <div class="conf-list">
-    <div class="conf-list-header">2027</div>
 
     <div class="conf-tab active" data-conf="atx">
-      <div class="conf-tab-flag">\ud83c\uddfa\ud83c\uddf8</div>
       <div class="conf-tab-info">
-        <div class="conf-tab-name">Austin, TX</div>
+        <div class="conf-tab-name">Austin</div>
         <div class="conf-tab-date">Feb 2\u20133, 2027</div>
       </div>
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
     <div class="conf-tab" data-conf="singapore">
-      <div class="conf-tab-flag">\ud83c\uddf8\ud83c\uddec</div>
       <div class="conf-tab-info">
         <div class="conf-tab-name">Singapore</div>
         <div class="conf-tab-date">Apr 19\u201320, 2027</div>
@@ -491,71 +556,42 @@
     </div>
 
     <div class="conf-tab" data-conf="sf">
-      <div class="conf-tab-flag">\ud83c\uddfa\ud83c\uddf8</div>
       <div class="conf-tab-info">
-        <div class="conf-tab-name">San Francisco, CA</div>
+        <div class="conf-tab-name">San Francisco</div>
         <div class="conf-tab-date">May 11\u201313, 2027</div>
       </div>
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
     <div class="conf-tab" data-conf="nyc">
-      <div class="conf-tab-flag">\ud83c\uddfa\ud83c\uddf8</div>
       <div class="conf-tab-info">
-        <div class="conf-tab-name">New York, NYC</div>
+        <div class="conf-tab-name">New York</div>
         <div class="conf-tab-date">Sept 14\u201316, 2027</div>
       </div>
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
     <div class="conf-tab" data-conf="sao">
-      <div class="conf-tab-flag">\ud83c\udde7\ud83c\uddf7</div>
       <div class="conf-tab-info">
-        <div class="conf-tab-name">S\u00e3o Paulo, BR</div>
+        <div class="conf-tab-name">S\u00e3o Paulo</div>
         <div class="conf-tab-date">Oct 2027</div>
       </div>
       <div class="conf-tab-badge b-soon">Soon</div>
     </div>
 
     <div class="conf-tab" data-conf="lon">
-      <div class="conf-tab-flag">\ud83c\uddec\ud83c\udde7</div>
       <div class="conf-tab-info">
-        <div class="conf-tab-name">London, UK</div>
+        <div class="conf-tab-name">London</div>
         <div class="conf-tab-date">Nov 2027</div>
       </div>
       <div class="conf-tab-badge b-soon">Soon</div>
-    </div>
-
-    <div class="conf-list-footer">
-      <a href="#">View all events \u2192</a>
     </div>
   </div>
 
   <!-- COL 2 + COL 3 wrappers per conference -->
 
   <!-- NYC -->
-  <div class="conf-detail" id="detail-nyc">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\uddfa\ud83c\uddf8</div>
-      <div class="detail-info">
-        <div class="detail-title">Marketplace Risk New York</div>
-        <div class="detail-meta">MRNYC27 \u00b7 Sept 14\u201316, 2027 \u00b7 New York, NY</div>
-        <div class="detail-badge b-early">Early Bird</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Draft Agenda</span></div>
-      <div class="sub-link"><span>Speaker Lineup</span></div>
-      <div class="sub-link"><span>Program Book</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Event Sponsors</span></div>
-      <div class="sub-link"><span>Scholarship</span></div>
-      <div class="sub-link"><span>Photo Gallery</span></div>
-      <div class="sub-link"><span>Venue & Logistics</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-nyc">
     <div class="event-img">
       <div class="event-img-bg img-nyc"></div>
@@ -566,34 +602,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now \u2014 Early Bird</a>
+      <a href="#" class="cta-primary">Register Now</a>
       <a href="#" class="cta-secondary">Call for Speakers</a>
     </div>
   </div>
 
   <!-- SAO PAULO -->
-  <div class="conf-detail" id="detail-sao">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\udde7\ud83c\uddf7</div>
-      <div class="detail-info">
-        <div class="detail-title">Digital Risk Summit S\u00e3o Paulo</div>
-        <div class="detail-meta">DRSAO27 \u00b7 Oct 2027 \u00b7 S\u00e3o Paulo, BR</div>
-        <div class="detail-badge b-soon">Coming Soon</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Draft Agenda</span></div>
-      <div class="sub-link"><span>Speaker Lineup</span></div>
-      <div class="sub-link"><span>Program Book</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Event Sponsors</span></div>
-      <div class="sub-link"><span>Scholarship</span></div>
-      <div class="sub-link"><span>Photo Gallery</span></div>
-      <div class="sub-link"><span>Venue & Logistics</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-sao">
     <div class="event-img">
       <div class="event-img-bg img-sao"></div>
@@ -604,34 +619,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-notify">Get Notified When Open</a>
-      <a href="#" class="cta-secondary">Express Interest to Speak</a>
+      <a href="#" class="cta-primary">Get Notified</a>
+      <a href="#" class="cta-secondary">Express Interest</a>
     </div>
   </div>
 
   <!-- LONDON -->
-  <div class="conf-detail" id="detail-lon">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\uddec\ud83c\udde7</div>
-      <div class="detail-info">
-        <div class="detail-title">Marketplace Risk Global Summit</div>
-        <div class="detail-meta">MRGS27 \u00b7 Nov 2027 \u00b7 London, UK</div>
-        <div class="detail-badge b-soon">Coming Soon</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Draft Agenda</span></div>
-      <div class="sub-link"><span>Speaker Lineup</span></div>
-      <div class="sub-link"><span>Program Book</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Event Sponsors</span></div>
-      <div class="sub-link"><span>Scholarship</span></div>
-      <div class="sub-link"><span>Photo Gallery</span></div>
-      <div class="sub-link"><span>Venue & Logistics</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail" id="detail-lon"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Agenda</span></a><a class="sub-link" href="#"><span>Speakers</span></a><a class="sub-link" href="#"><span>Program book</span></a><a class="sub-link" href="#"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Scholarship</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-lon">
     <div class="event-img">
       <div class="event-img-bg img-lon"></div>
@@ -642,29 +636,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-notify">Get Notified When Open</a>
-      <a href="#" class="cta-secondary">Express Interest to Speak</a>
+      <a href="#" class="cta-primary">Get Notified</a>
+      <a href="#" class="cta-secondary">Express Interest</a>
     </div>
   </div>
 
   <!-- AUSTIN -->
-  <div class="conf-detail active" id="detail-atx">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\uddfa\ud83c\uddf8</div>
-      <div class="detail-info">
-        <div class="detail-title">Marketplace Risk Austin</div>
-        <div class="detail-meta">MRATX27 \u00b7 Feb 2\u20133, 2027 \u00b7 Austin, TX</div>
-        <div class="detail-badge b-early">Early Bird</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Sponsor</span></div>
-      <div class="sub-link"><span>Venue</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail active" id="detail-atx"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual active" id="visual-atx">
     <div class="event-img">
       <div class="event-img-bg img-atx"></div>
@@ -675,29 +653,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now \u2014 Early Bird</a>
+      <a href="#" class="cta-primary">Register Now</a>
       <a href="#" class="cta-secondary">Call for Speakers</a>
     </div>
   </div>
 
   <!-- SINGAPORE -->
-  <div class="conf-detail" id="detail-singapore">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\uddf8\ud83c\uddec</div>
-      <div class="detail-info">
-        <div class="detail-title">Marketplace Risk Conference Singapore</div>
-        <div class="detail-meta">MR Singapore \u00b7 Apr 19\u201320, 2027 \u00b7 Singapore</div>
-        <div class="detail-badge b-early">Early Bird</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Sponsor</span></div>
-      <div class="sub-link"><span>Venue</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail" id="detail-singapore"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-singapore">
     <div class="event-img">
       <div class="event-img-bg img-singapore"></div>
@@ -708,29 +670,13 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now \u2014 Early Bird</a>
+      <a href="#" class="cta-primary">Register Now</a>
       <a href="#" class="cta-secondary">Call for Speakers</a>
     </div>
   </div>
 
   <!-- SAN FRANCISCO -->
-  <div class="conf-detail" id="detail-sf">
-    <div class="detail-topbar">
-      <div class="detail-flag">\ud83c\uddfa\ud83c\uddf8</div>
-      <div class="detail-info">
-        <div class="detail-title">Marketplace Risk Management Conference</div>
-        <div class="detail-meta">MRMC27 \u00b7 May 11\u201313, 2027 \u00b7 San Francisco, CA</div>
-        <div class="detail-badge b-early">Early Bird</div>
-      </div>
-    </div>
-    <div class="submenu-grid">
-      <div class="sub-link"><span>About the Event</span></div>
-      <div class="sub-link"><span>Call for Speakers</span></div>
-      <div class="sub-link"><span>Sponsor</span></div>
-      <div class="sub-link"><span>Venue</span></div>
-      <div class="sub-link"><span>Contact</span></div>
-    </div>
-  </div>
+  <div class="conf-detail" id="detail-sf"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="#"><span>About</span></a><a class="sub-link" href="#"><span>Venue and logistics</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="#"><span>Call for speakers</span></a><a class="sub-link" href="#"><span>Sponsors</span></a><a class="sub-link" href="#"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-sf">
     <div class="event-img">
       <div class="event-img-bg img-sf"></div>
@@ -741,11 +687,14 @@
       </div>
     </div>
     <div class="event-ctas">
-      <a href="#" class="cta-primary">Register Now \u2014 Early Bird</a>
+      <a href="#" class="cta-primary">Register Now</a>
       <a href="#" class="cta-secondary">Call for Speakers</a>
     </div>
   </div>
 
+  <div class="conf-list-footer">
+      <a href="#">View all events \u2192</a>
+    </div>
 </div><!-- /dropEvents -->
 
 <!-- \u2500\u2500 RESOURCES DROPDOWN \u2500\u2500 -->
@@ -774,6 +723,9 @@
         var r=this.attachShadow({mode:'open'});
         r.innerHTML='<style>'+CSS+'</style>'+HTML;
       }
+      var fr=this.getAttribute('font-regular'),fb=this.getAttribute('font-bold');
+      if(fr)this.style.setProperty('--mr-regular',fr);
+      if(fb)this.style.setProperty('--mr-bold',fb);
       this._init();
     }
     disconnectedCallback(){
@@ -803,7 +755,8 @@
       function placePanel(){ // mobile hamburger panel sits right under the bar
         var b=wrapper.getBoundingClientRect();
         navItems.style.top=(b.bottom+8)+'px';
-        navItems.style.right=Math.max(12,window.innerWidth-b.right)+'px';
+        var pw=Math.min(480,window.innerWidth-24);
+        navItems.style.right=Math.max(12,Math.min(window.innerWidth-b.right,window.innerWidth-pw-12))+'px';
         navItems.style.maxHeight=(window.innerHeight-b.bottom-20)+'px';
       }
       function layout(){

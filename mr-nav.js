@@ -354,7 +354,7 @@
 .cta-primary{font-size:12px;letter-spacing:0.05em;white-space:nowrap;padding:14px 10px}
 
 /* tablet landscape / small laptop */
-@media (max-width:1123px){
+@media (max-width:0px){
   .mega{grid-template-columns:250px minmax(0,1fr) 220px}
   .cta-primary{white-space:normal}
   .conf-tab{padding:12px 12px 12px 16px;gap:10px}
@@ -365,7 +365,7 @@
   .cta-primary{font-size:12px;letter-spacing:0.06em}
 }
 /* tablet portrait + phones: single column */
-@media (max-width:860px){
+@media (min-width:0px){
   .nav-wrapper{height:56px;border-radius:12px;margin:8px auto}
   .nav-items{width:100%;justify-content:space-around;gap:0}
   .nav-item{padding:0 12px;font-size:13px;height:38px;letter-spacing:0.05em}
@@ -395,7 +395,7 @@
 
 /* \u2550\u2550\u2550 v10: hamburger menu (\u2264860px) \u2550\u2550\u2550 */
 .nav-burger{display:none}
-@media (max-width:860px){
+@media (min-width:0px){
   .nav-wrapper{justify-content:flex-end;padding:0 8px;align-items:center}
   .nav-burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;background:transparent;border:0;border-radius:10px;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
   .nav-burger:hover{background:rgba(255,255,255,0.08)}
@@ -427,7 +427,7 @@
 .nav-root{position:relative;width:100%;display:flex;justify-content:center;padding:0 12px}
 .nav-wrapper{width:fit-content;max-width:none;margin:12px 0;padding:0 8px;height:56px}
 .nav-sponsor{display:none}
-@media (max-width:860px){
+@media (min-width:0px){
   .nav-root{justify-content:flex-end}
   .nav-wrapper{position:static;margin:8px 0;padding:0 6px;height:56px;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(13,13,13,0.9)}
   .nav-items{top:calc(100% - 2px);left:12px;right:12px}
@@ -436,15 +436,14 @@
   .nav-sponsor:hover{background:#e05a4e}
 }
 
-/* custom element adaptations */
-:host{display:block;position:relative}
-.nav-root{padding:0}
-.nav-wrapper{margin:0}
-@media (max-width:860px){
-  .nav-root{padding:0}
-  .nav-wrapper{margin:0}
-  .nav-items{position:fixed;top:auto;left:12px;right:12px}
-}
+/* custom element adaptations: hamburger at every width */
+:host{display:block;position:relative;height:100%}
+.nav-root{padding:0;height:100%;align-items:center;justify-content:flex-end}
+.nav-wrapper{height:auto;margin:0;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.nav-burger{width:50px;height:50px;background:rgba(13,13,13,0.92);border:2px solid #e05a4e;border-radius:14px;transition:background .15s}
+.nav-burger:hover,.nav-wrapper.menu-open .nav-burger{background:rgba(224,90,78,0.18)}
+.nav-items{position:fixed;top:auto;left:auto;right:12px;width:min(480px,calc(100vw - 24px))}
+@media (min-width:861px){.nav-sponsor{display:none}}
 `;
   var HTML=`<div class="mr"><div class="nav-root">
 <div class="nav-wrapper">
@@ -792,7 +791,7 @@
       var wrapper=root.querySelector('.nav-wrapper'),burger=$('navBurger'),navItems=$('navItems');
       var mq=window.matchMedia('(max-width:860px)');
       var canHover=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-      var isMobile=function(){return mq.matches;};
+      var isMobile=function(){return true;}; // hamburger layout at every width
       var hideTimer=null;
 
       function closeAll(){
@@ -804,6 +803,7 @@
       function placePanel(){ // mobile hamburger panel sits right under the bar
         var b=wrapper.getBoundingClientRect();
         navItems.style.top=(b.bottom+8)+'px';
+        navItems.style.right=Math.max(12,window.innerWidth-b.right)+'px';
         navItems.style.maxHeight=(window.innerHeight-b.bottom-20)+'px';
       }
       function layout(){

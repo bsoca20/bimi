@@ -828,7 +828,10 @@
         e.stopPropagation();
         var open=wrapper.classList.toggle('menu-open');
         burger.setAttribute('aria-expanded',open?'true':'false');
-        if(open)placePanel();else closeAll();
+        if(open){
+          placePanel();
+          showDrop(navEvents,dropEvents,true); // Events open by default; keeps the last selected event (Austin on first open)
+        }else closeAll();
       });
 
       function activate(tab){

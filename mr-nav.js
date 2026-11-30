@@ -537,6 +537,9 @@
 .conf-visual:hover .event-img-bg{transform:none}
 .event-img-overlay,.event-img-label{display:none}
 
+/* v15 */
+.conf-tab,.event-img{cursor:pointer}
+.event-img:focus-visible{outline:2px solid var(--mr-accent);outline-offset:-2px}
 /* v14: badges as in brand reference, links, desktop flyout */
 .conf-tab-badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--mr-bold);font-weight:700;font-size:10px;line-height:1;letter-spacing:0.14em;text-transform:uppercase;padding:5px 9px;border-radius:8px}
 .b-early{background:rgba(217,87,76,0.12);color:#E36A5E;border:1px solid rgba(217,87,76,0.5)}
@@ -591,7 +594,7 @@ a.res-item{display:flex;color:inherit}
   <!-- COL 1: Conference list -->
   <div class="conf-list">
 
-    <div class="conf-tab active" data-conf="atx">
+    <div class="conf-tab active" data-conf="atx" data-href="https://www.marketplacerisk.com/austin-conference">
       <div class="conf-tab-info">
         <div class="conf-tab-name">Austin</div>
         <div class="conf-tab-date">Feb 2\u20133, 2027</div>
@@ -599,7 +602,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
-    <div class="conf-tab" data-conf="singapore">
+    <div class="conf-tab" data-conf="singapore" data-href="https://www.marketplacerisk.com/singapore-summit">
       <div class="conf-tab-info">
         <div class="conf-tab-name">Singapore</div>
         <div class="conf-tab-date">Apr 19\u201320, 2027</div>
@@ -607,7 +610,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
-    <div class="conf-tab" data-conf="sf">
+    <div class="conf-tab" data-conf="sf" data-href="https://www.marketplacerisk.com/san-francisco-conference">
       <div class="conf-tab-info">
         <div class="conf-tab-name">San Francisco</div>
         <div class="conf-tab-date">May 11\u201313, 2027</div>
@@ -615,7 +618,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
-    <div class="conf-tab" data-conf="nyc">
+    <div class="conf-tab" data-conf="nyc" data-href="https://www.marketplacerisk.com/new-york-conference">
       <div class="conf-tab-info">
         <div class="conf-tab-name">New York</div>
         <div class="conf-tab-date">Sept 2027</div>
@@ -623,7 +626,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-soon">Soon</div>
     </div>
 
-    <div class="conf-tab" data-conf="sao">
+    <div class="conf-tab" data-conf="sao" data-href="https://www.marketplacerisk.com/sao-paulo-summit">
       <div class="conf-tab-info">
         <div class="conf-tab-name">S\u00e3o Paulo</div>
         <div class="conf-tab-date">Oct 2027</div>
@@ -631,7 +634,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-soon">Soon</div>
     </div>
 
-    <div class="conf-tab" data-conf="lon">
+    <div class="conf-tab" data-conf="lon" data-href="https://www.marketplacerisk.com/london-summit">
       <div class="conf-tab-info">
         <div class="conf-tab-name">London</div>
         <div class="conf-tab-date">Nov 2027</div>
@@ -644,7 +647,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- NYC -->
   <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mrnyc"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mrnyc"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-nyc">
+  <div class="conf-visual" id="visual-nyc" data-href="https://www.marketplacerisk.com/new-york-conference">
     <div class="event-img">
       <div class="event-img-bg img-nyc"></div>
       <div class="event-img-overlay"></div>
@@ -661,7 +664,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- SAO PAULO -->
   <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-drsao"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-drsao"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-sao">
+  <div class="conf-visual" id="visual-sao" data-href="https://www.marketplacerisk.com/sao-paulo-summit">
     <div class="event-img">
       <div class="event-img-bg img-sao"></div>
       <div class="event-img-overlay"></div>
@@ -678,7 +681,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- LONDON -->
   <div class="conf-detail" id="detail-lon"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/london-summit"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mrgs"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mrgs"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/london-summit/mrgs-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/london-summit/mrgs-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/london-summit/mrgs-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/london-summit/mrgs-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/london-summit/mrgs-scholarships"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-lon">
+  <div class="conf-visual" id="visual-lon" data-href="https://www.marketplacerisk.com/london-summit">
     <div class="event-img">
       <div class="event-img-bg img-lon"></div>
       <div class="event-img-overlay"></div>
@@ -695,7 +698,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- AUSTIN -->
   <div class="conf-detail active" id="detail-atx"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mratx"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mratx"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference/mratx-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference/mratx-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference/mratx-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/event-details/marketplace-risk-austin-conference-2027-mratx27"><span>Get tickets</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference/mratx-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/austin-conference/mratx-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual active" id="visual-atx">
+  <div class="conf-visual active" id="visual-atx" data-href="https://www.marketplacerisk.com/austin-conference">
     <div class="event-img">
       <div class="event-img-bg img-atx"></div>
       <div class="event-img-overlay"></div>
@@ -712,7 +715,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- SINGAPORE -->
   <div class="conf-detail" id="detail-singapore"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/singapore-summit"><span>About</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/event-details/digital-risk-summit-singapore-2027-drsg27"><span>Get tickets</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-singapore">
+  <div class="conf-visual" id="visual-singapore" data-href="https://www.marketplacerisk.com/singapore-summit">
     <div class="event-img">
       <div class="event-img-bg img-singapore"></div>
       <div class="event-img-overlay"></div>
@@ -729,7 +732,7 @@ a.res-item{display:flex;color:inherit}
 
   <!-- SAN FRANCISCO -->
   <div class="conf-detail" id="detail-sf"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mrmc"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mrmc"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference/mrmc-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference/mrmc-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference/mrmc-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/event-details/marketplace-risk-management-conference-2027-mrmc27"><span>Get tickets</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference/mrmc-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/san-francisco-conference/mrmc-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-sf">
+  <div class="conf-visual" id="visual-sf" data-href="https://www.marketplacerisk.com/san-francisco-conference">
     <div class="event-img">
       <div class="event-img-bg img-sf"></div>
       <div class="event-img-overlay"></div>
@@ -832,7 +835,6 @@ a.res-item{display:flex;color:inherit}
           on(dropEl,'mouseenter',function(){clearTimeout(hideTimer);});
           on(dropEl,'mouseleave',function(){if(!isMobile())hideDrop();});
         }
-        on(navEl,'mouseenter',function(){if(canHover&&wide()&&wrapper.classList.contains('menu-open'))showDrop(navEl,dropEl,centerOnPill);});
         on(navEl,'click',function(e){
           e.stopPropagation();
           if(!wide()&&(isMobile()||!canHover)&&dropEl.classList.contains('visible'))closeAll();
@@ -852,6 +854,7 @@ a.res-item{display:flex;color:inherit}
         burger.setAttribute('aria-expanded',open?'true':'false');
         if(open){
           placePanel();
+          activateCurrent();
           showDrop(navEvents,dropEvents,true); // Events open by default; keeps the last selected event (Austin on first open)
         }else closeAll();
       });
@@ -866,9 +869,27 @@ a.res-item{display:flex;color:inherit}
         if(d)d.classList.add('active');if(v)v.classList.add('active');
       }
       root.querySelectorAll('.conf-tab').forEach(function(tab){
-        if(canHover)on(tab,'mouseenter',function(){if(wide())activate(tab);});
-        on(tab,'click',function(){activate(tab);});
+        on(tab,'click',function(){
+          if(tab.classList.contains('active')&&tab.dataset.href){window.location.href=tab.dataset.href;return;} // 2nd click on the open event -> its landing
+          activate(tab);
+        });
       });
+      root.querySelectorAll('.conf-visual .event-img').forEach(function(img){
+        var vis=img.closest('.conf-visual'),href=vis&&vis.dataset.href;
+        if(!href)return;
+        img.setAttribute('role','link');img.setAttribute('tabindex','0');
+        on(img,'click',function(){window.location.href=href;});
+        on(img,'keydown',function(e){if(e.key==='Enter')window.location.href=href;});
+      });
+      // event matching the current page (Wix keeps the header between pages, so this runs on every open)
+      var PAGE_RX=[['atx',/austin|mratx/],['singapore',/singapore|drsg/],['sf',/san-francisco|mrmc/],['nyc',/new-york|mrnyc/],['sao',/sao-paulo|drsao/],['lon',/london|mrgs/]];
+      function activateCurrent(){
+        var path=(window.location.pathname||'').toLowerCase();
+        for(var i=0;i<PAGE_RX.length;i++){
+          if(PAGE_RX[i][1].test(path)){var tb=root.querySelector('.conf-tab[data-conf="'+PAGE_RX[i][0]+'"]');if(tb){activate(tb);return;}}
+        }
+      }
+      activateCurrent();
 
       function outside(e){
         var p=e.composedPath?e.composedPath():[];

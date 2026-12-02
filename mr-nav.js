@@ -564,7 +564,7 @@ a.res-item{display:flex;color:inherit}
  .event-ctas{padding:12px 14px 14px}
  .cta-primary,.cta-secondary{height:44px}
  .sub-link{padding:5px 0}
- .dropdown.res.visible{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;align-content:start;padding:4px 6px}
+ .dropdown.res.visible{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;align-content:start;padding:4px 6px}
  .res-group+.res-group{border:0;margin:0;padding:0}
 }
 `;
@@ -752,9 +752,8 @@ a.res-item{display:flex;color:inherit}
 <!-- \u2500\u2500 RESOURCES DROPDOWN \u2500\u2500 -->
 <div class="dropdown res" id="dropResources">
   <div class="res-group"><div class="res-section-label">Content</div><a class="res-item" href="https://www.marketplacerisk.com/blog"><span>Blog</span></a><a class="res-item" href="https://www.marketplacerisk.com/platform-podcast"><span>Platform podcast</span></a><a class="res-item" href="https://www.marketplacerisk.com/virtual-events"><span>Virtual events</span></a><a class="res-item" href="https://www.marketplacerisk.com/newsletter"><span>Newsletter</span></a></div>
-  <div class="res-group"><div class="res-section-label">Publications</div><a class="res-item" href="https://www.marketplacerisk.com/monitor"><span>MR Monitor</span></a></div>
   <div class="res-group"><div class="res-section-label">Directory & programs</div><a class="res-item" href="https://www.marketplacerisk.com/vendor-directory"><span>Vendor directory</span></a><a class="res-item" href="https://www.marketplacerisk.com/job-opportunities"><span>Job opportunities</span></a><a class="res-item" href="https://www.marketplacerisk.com/excellence-program"><span>Excellence program</span></a></div>
-  <div class="res-group"><div class="res-section-label">More</div><a class="res-item" href="https://www.marketplacerisk.com/store"><span>Store</span></a><a class="res-item" href="https://www.marketplacerisk.com/contact"><span>Contact us</span></a></div>
+  <div class="res-group"><div class="res-section-label">More</div><a class="res-item" href="https://www.marketplacerisk.com/category/all-products"><span>Store</span></a><a class="res-item" href="https://www.marketplacerisk.com/contact"><span>Contact us</span></a></div>
 </div></div>`;
 
   class MRNav extends HTMLElement{

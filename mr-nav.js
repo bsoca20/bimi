@@ -623,7 +623,7 @@ a.res-item{display:flex;color:inherit}
         <div class="conf-tab-name">New York</div>
         <div class="conf-tab-date">Sept 14\u201316, 2027</div>
       </div>
-      <div class="conf-tab-badge b-soon">Soon</div>
+      <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
     <div class="conf-tab" data-conf="sao" data-href="https://www.marketplacerisk.com/sao-paulo-summit">
@@ -646,7 +646,7 @@ a.res-item{display:flex;color:inherit}
   <!-- COL 2 + COL 3 wrappers per conference -->
 
   <!-- NYC -->
-  <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mrnyc"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mrnyc"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
+  <div class="conf-detail" id="detail-nyc"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-mrnyc"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-mrnyc"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/event-details/marketplace-risk-new-york-conference-2027-mrnyc27"><span>Get tickets</span></a><a class="sub-link" href="https://www.marketplacerisk.com/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/new-york-conference/mrnyc-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/contact"><span>Contact</span></a></div></div></div>
   <div class="conf-visual" id="visual-nyc" data-href="https://www.marketplacerisk.com/new-york-conference">
     <div class="event-img">
       <div class="event-img-bg img-nyc"></div>
@@ -657,7 +657,7 @@ a.res-item{display:flex;color:inherit}
       </div>
     </div>
     <div class="event-ctas">
-      <a href="https://www.marketplacerisk.com/subscribe-newsletter" class="cta-secondary">Get notified</a>
+      <a href="https://www.marketplacerisk.com/event-details/marketplace-risk-new-york-conference-2027-mrnyc27" class="cta-primary">Get tickets</a>
       <a href="https://www.marketplacerisk.com/call-for-speakers" class="cta-secondary">Call for speakers</a>
     </div>
   </div>

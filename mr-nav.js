@@ -626,7 +626,7 @@ a.res-item{display:flex;color:inherit}
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
-    <div class="conf-tab" data-conf="sao" data-href="https://www.marketplacerisk.com/sao-paulo-summit">
+    <div class="conf-tab" data-conf="sao" data-href="https://www.marketplacerisk.com/pt/sao-paulo-summit">
       <div class="conf-tab-info">
         <div class="conf-tab-name">S\u00e3o Paulo</div>
         <div class="conf-tab-date">Oct 2027</div>
@@ -663,8 +663,8 @@ a.res-item{display:flex;color:inherit}
   </div>
 
   <!-- SAO PAULO -->
-  <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/agenda-drsao"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/speakers-drsao"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/pt/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/sao-paulo-summit/drsao-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/contact"><span>Contact</span></a></div></div></div>
-  <div class="conf-visual" id="visual-sao" data-href="https://www.marketplacerisk.com/sao-paulo-summit">
+  <div class="conf-detail" id="detail-sao"><div class="submenu-grid"><div class="sub-col"><p class="sub-label">The event</p><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit"><span>About</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/agenda-drsao"><span>Agenda</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/speakers-drsao"><span>Speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit/drsao-logistics"><span>Venue & logistics</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit/drsao-program-books"><span>Program book</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit/drsao-gallery"><span>Photo gallery</span></a></div><div class="sub-col"><p class="sub-label">Get involved</p><a class="sub-link" href="https://www.marketplacerisk.com/pt/subscribe-newsletter"><span>Get notified</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/call-for-speakers"><span>Call for speakers</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit/drsao-sponsors"><span>Sponsors</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/sao-paulo-summit/drsao-scholarship"><span>Scholarships</span></a><a class="sub-link" href="https://www.marketplacerisk.com/pt/contact"><span>Contact</span></a></div></div></div>
+  <div class="conf-visual" id="visual-sao" data-href="https://www.marketplacerisk.com/pt/sao-paulo-summit">
     <div class="event-img">
       <div class="event-img-bg img-sao"></div>
       <div class="event-img-overlay"></div>

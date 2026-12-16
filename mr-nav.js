@@ -621,7 +621,7 @@ a.res-item{display:flex;color:inherit}
     <div class="conf-tab" data-conf="nyc" data-href="https://www.marketplacerisk.com/new-york-conference">
       <div class="conf-tab-info">
         <div class="conf-tab-name">New York</div>
-        <div class="conf-tab-date">Sept 14\u201316, 2027</div>
+        <div class="conf-tab-date">Sept 13\u201315, 2027</div>
       </div>
       <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
@@ -629,9 +629,9 @@ a.res-item{display:flex;color:inherit}
     <div class="conf-tab" data-conf="sao" data-href="https://www.marketplacerisk.com/pt/sao-paulo-summit">
       <div class="conf-tab-info">
         <div class="conf-tab-name">S\u00e3o Paulo</div>
-        <div class="conf-tab-date">Oct 2027</div>
+        <div class="conf-tab-date">Oct 5\u20137, 2027</div>
       </div>
-      <div class="conf-tab-badge b-soon">Soon</div>
+      <div class="conf-tab-badge b-early">Early Bird</div>
     </div>
 
     <div class="conf-tab" data-conf="lon" data-href="https://www.marketplacerisk.com/london-summit">
@@ -653,7 +653,7 @@ a.res-item{display:flex;color:inherit}
       <div class="event-img-overlay"></div>
       <div class="event-img-label">
         <div class="event-img-city">New York</div>
-        <div class="event-img-dates">Sept 14\u201316, 2027</div>
+        <div class="event-img-dates">Sept 13\u201315, 2027</div>
       </div>
     </div>
     <div class="event-ctas">
@@ -670,11 +670,11 @@ a.res-item{display:flex;color:inherit}
       <div class="event-img-overlay"></div>
       <div class="event-img-label">
         <div class="event-img-city">S\u00e3o Paulo</div>
-        <div class="event-img-dates">Oct 2027</div>
+        <div class="event-img-dates">Oct 5\u20137, 2027</div>
       </div>
     </div>
     <div class="event-ctas">
-      <a href="https://www.marketplacerisk.com/pt/subscribe-newsletter" class="cta-secondary">Get notified</a>
+      <a href="https://www.marketplacerisk.com/event-details/digital-risk-summit-sao-paulo-2027-drsao27" class="cta-primary">Get tickets</a>
       <a href="https://www.marketplacerisk.com/pt/call-for-speakers" class="cta-secondary">Call for speakers</a>
     </div>
   </div>
